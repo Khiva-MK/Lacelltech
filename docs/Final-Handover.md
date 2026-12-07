@@ -1,42 +1,40 @@
-# LaCell Tech — Implementation and Handover Status
+# LaCell Tech — Corrective Handover
 
 Date: 2026-12-08
 
 ## Implemented
-- Premium responsive Next.js website
-- Homepage, services, products, about, contact, FAQ, privacy, terms and repair quote routes
-- Click-to-call and directions actions
-- Server-side quote validation API
-- Sitemap and robots configuration
-- LocalBusiness JSON-LD baseline
-- Mobile and desktop responsive styling
-- Initial project, discovery and migration documentation
-- Automated tests and production build
+- Lightweight static HTML, CSS and vanilla JavaScript implementation
+- Actual extracted LaCell Tech Wix logo
+- Premium responsive homepage and commercial internal pages
+- Phone, tablet and computer repair pages
+- Products, about, contact, quote and FAQ pages
+- Page-specific titles and descriptions
+- XML sitemap and staging robots policy
+- Homepage LocalBusiness JSON-LD
+- Staging-safe form validation
+- Direct click-to-call and Google Maps actions
 
 ## Working preview
-- `http://localhost:3001` (local development preview)
-- Production build completed successfully
+- Local static preview: `http://localhost:4173`
+- No public URL claimed unless authorized deployment succeeds
 
-## Not yet operational until approval/configuration
-- Email notifications and photo upload
-- Appointment booking
-- GA4, GTM, Meta Pixel and conversion events
-- CAPTCHA/rate limiting
-- Production domain/DNS and HTTPS
-- Old `.com` redirects
-- Google Business Profile and social profile updates
-- Real testimonials and product inventory
-- Verified email address selection
+## Public staging preview
+- https://rubber-cant-smith-experiencing.trycloudflare.com
+- Temporary HTTPS Cloudflare Tunnel; no production DNS or indexing changes.
 
-## Outstanding client requirements
-- Confirm exact repair and retail services
-- Supply authorized logo and brand assets
-- Confirm authorized warranties, turnaround and prices
-- Confirm Sunday hours and appointment availability
-- Confirm public email
-- Provide domain, registrar, DNS, hosting and Wix access
-- Authorize Google, Facebook and Instagram profile changes
-- Provide approved reviews and storefront/repair imagery
+## Staging form behavior
+- The repair quote and contact forms validate and show a preview-only status.
+- They do not send email or store customer data.
+
+## Outstanding client approvals
+- Live email delivery provider
+- Exact repair and retail services
+- Supported brands and devices
+- Warranty, turnaround and price statements
+- Sunday hours and appointment availability
+- Authorized storefront and technician photography
+- Authorized Google rating/review integration
+- Production domain, DNS and hosting access
 
 ## Production readiness
-Technically ready for staging. Production launch requires client approval and integrations listed above.
+The static artifact is suitable for staging review. Production launch requires client-approved content and integrations.

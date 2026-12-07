@@ -7,3 +7,11 @@ const footer=document.querySelector('footer .container');
 if(footer&&!footer.querySelector('.social-links')){const host=document.createElement('div');host.innerHTML=socialMarkup;footer.insertBefore(host.firstElementChild,footer.querySelector('.footer-bottom')||null)}
 
 if(!document.querySelector('.floating-social')){const float=document.createElement('div');float.className='floating-social';float.innerHTML=`<a href="https://www.facebook.com/lacelltech/" target="_blank" rel="noreferrer" aria-label="Facebook">f</a><a href="https://www.instagram.com/lacelltech/" target="_blank" rel="noreferrer" aria-label="Instagram">◎</a><a href="https://wa.me/15199623005" target="_blank" rel="noreferrer" aria-label="WhatsApp">◉</a>`;document.body.appendChild(float)}
+const heroVideo=document.querySelector('.hero-video');
+const videoToggle=document.querySelector('.video-toggle');
+if(heroVideo&&videoToggle){
+  videoToggle.addEventListener('click',()=>{
+    if(heroVideo.paused){heroVideo.play();videoToggle.textContent='Ⅱ';videoToggle.setAttribute('aria-label','Pause technology video');}
+    else{heroVideo.pause();videoToggle.textContent='▶';videoToggle.setAttribute('aria-label','Play technology video');}
+  });
+}

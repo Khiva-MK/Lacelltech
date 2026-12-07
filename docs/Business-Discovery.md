@@ -34,5 +34,13 @@ Date: 2026-12-08
 - Public page exposes a Facebook profile and Google Maps CID
 - Existing tech support booking is visible as a one-hour free booking service
 
+## Public evidence update (2026-12-08)
+- BBB: phone repair, computer repair, network computers, computer dealers and photographic equipment repair categories; address and telephone confirmed.
+- Loc8NearMe: 4.9/5 with 158 reviews; reviews mention phone screen repair, charging-port repair, liquid-damaged phone recovery and on-site service.
+- Cloutly: public Google review excerpts confirm iPhone screen repair, fast turnaround, reasonable pricing and strong customer service.
+- Wix: tablets, laptops and a free one-hour Tech Support booking remain visible as existing functionality.
+- Public hours conflict: Wix lists 10 AM–7 PM weekdays and 11 AM–5 PM Saturday, while directory sources list 11 AM–7 PM weekdays and 12–6 PM Saturday. Hours remain call-confirmed rather than published as fixed.
+- WhatsApp is not publicly confirmed as an active business channel. A wa.me shortcut now uses the public business number for staging, pending confirmation that WhatsApp Business is active.
+
 ## Source limitations
 Google search observation was blocked by a network challenge. Instagram public extraction was login-gated. Facebook public extraction returned a generic login view. Social and review claims therefore need client exports or direct authorized profile access.

@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 
-for (const name of ["index","services","phone-repair","tablet-repair","computer-repair","products","about","contact","repair-quote","faq","privacy","terms"]) {
+for (const name of ["index","services","phone-repair","iphone-repair","samsung-repair","tablet-repair","computer-repair","products","about","contact","repair-quote","faq","privacy","terms"]) {
   test(`${name} is a complete HTML page`, async () => {
     const source = await readFile(`site/${name}.html`, "utf8");
     assert.match(source, /<!doctype html>/i);

@@ -2,7 +2,7 @@ import { chromium } from 'playwright';
 import fs from 'node:fs/promises';
 
 const base=process.env.STAGING_URL || 'http://localhost:4173';
-const routes=['/','/services','/iphone-repair','/samsung-repair','/tablet-repair','/computer-repair','/phone-repair','/products','/about','/contact','/repair-quote','/faq','/privacy','/terms'];
+const routes=['/','/services','/iphone-repair','/samsung-repair','/tablet-repair','/computer-repair','/playstation-5-repair','/phone-repair','/products','/about','/contact','/repair-quote','/faq','/privacy','/terms'];
 const viewports=[[1920,1080],[1440,900],[1366,768],[768,1024],[390,844],[360,800]];
 await fs.mkdir('screenshots/visual-qa',{recursive:true});
 const browser=await chromium.launch({headless:true});
@@ -28,4 +28,4 @@ for(const [width,height] of viewports){
 }
 await browser.close();
 if(failures.length){console.error(failures.join('\n'));process.exit(1)}
-console.log('Visual QA passed across 14 routes at 6 viewport sizes.');
+console.log('Visual QA passed across 15 routes at 6 viewport sizes.');

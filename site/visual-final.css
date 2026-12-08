@@ -1,0 +1,3 @@
+@media(max-width:900px){.issue-layout,.enquiry-grid,.faq-layout{grid-template-columns:1fr!important}.issue-grid,.enquiry-steps{width:100%!important;max-width:100%!important}.issue-grid{grid-template-columns:1fr 1fr!important}.issue-grid a,.enquiry-steps>div{min-width:0!important}.hero-reel{width:100%!important;transform:none!important}}
+@media(max-width:600px){.issue-grid,.enquiry-steps{grid-template-columns:1fr!important}.hero-reel{width:405px!important;max-width:none!important;margin-left:calc((100% - 405px)/2)!important}.device-card b{max-width:100%;overflow-wrap:anywhere}}
+.hero-media{width:100%!important;height:100%!important;object-fit:cover!important}.hero-copy .button-light{color:#151922!important}.hero-copy .hero-actions{position:relative;z-index:6}

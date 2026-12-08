@@ -9,6 +9,11 @@ const types = {".html":"text/html; charset=utf-8",".css":"text/css; charset=utf-
 createServer(async (req,res)=>{
   try {
     const pathname = decodeURIComponent(new URL(req.url || "/", "http://localhost").pathname);
+    if (pathname === "/styles.css") {
+      const css=await readFile(join(root,"visual.css"))+"\n"+await readFile(join(root,"visual-final.css"));
+      res.writeHead(200,{ "Content-Type":"text/css; charset=utf-8","X-Robots-Tag":"noindex, nofollow","Cache-Control":"no-cache" });
+      res.end(css); return;
+    }
     let file = pathname === "/" ? "index.html" : normalize(pathname).replace(/^[/\\]+/,"").replace(/\\/g,"/");
     const isAsset = file.startsWith("assets/");
     if (!extname(file) && !isAsset) file += ".html";

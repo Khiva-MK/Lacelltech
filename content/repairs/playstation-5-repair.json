@@ -1,0 +1,28 @@
+{
+  "title": "PlayStation 5 repair",
+  "published": true,
+  "breadcrumb": "PlayStation 5",
+  "intro": "Request diagnostics and practical guidance for PS5 hardware, connectivity and console issues.",
+  "seo": { "title": "PlayStation 5 Repair in LaSalle | LaCell Tech", "description": "Request PlayStation 5 diagnostics and repair guidance from LaCell Tech in LaSalle, Ontario." },
+  "menu": { "show": true, "order": 5, "label": "PlayStation 5 repair", "subtitle": "Console diagnostics", "icon": "PS5", "home_button": "PS5" },
+  "feature": {
+    "image": "/assets/playstation-5.jpg",
+    "image_alt": "PlayStation 5 console and controller",
+    "kicker": "Console support",
+    "title": "Describe the issue before you visit.",
+    "text": "PlayStation 5 service and availability are not yet represented as confirmed in the existing website. Submit a request or call the store to confirm whether the console can be assessed.",
+    "bullets": ["Console not powering on", "Overheating or unexpected shutdown", "HDMI or display output concern", "Disc drive issues", "Storage or software troubleshooting", "Controller, network or connectivity help"],
+    "button_text": "Request PS5 diagnostics"
+  },
+  "issues": {
+    "kicker": "Before bringing it in",
+    "title": "Share the warning signs.",
+    "items": [
+      { "title": "Won’t turn on", "subtitle": "Power or startup failure" },
+      { "title": "No picture", "subtitle": "HDMI or display output issue" },
+      { "title": "Overheating", "subtitle": "Fan, airflow or shutdown concern" },
+      { "title": "Disc or network", "subtitle": "Drive, online or software issue" }
+    ]
+  },
+  "steps": { "kicker": "", "title": "", "items": [] }
+}

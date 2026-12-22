@@ -1,0 +1,14 @@
+{
+  "seo": { "title": "Phones & Accessories in LaSalle | LaCell Tech", "description": "Enquire about phones and accessories available at LaCell Tech in LaSalle, Ontario." },
+  "hero": { "breadcrumb": "Products", "title": "Devices & accessories", "intro": "Enquire about technology products and everyday accessories available at the LaSalle store." },
+  "kicker": "Retail categories",
+  "title": "Explore practical technology.",
+  "cards": [
+    { "image": "/assets/hero-phone.jpg", "image_alt": "Mobile phone devices", "title": "Mobile phones", "text": "Ask about current device availability and supported options." },
+    { "image": "/assets/products.jpg", "image_alt": "Phone protection accessories", "title": "Cases & screen protection", "text": "Protective accessories for everyday use." },
+    { "image": "/assets/phone-repair.jpg", "image_alt": "Chargers and cables", "title": "Chargers & cables", "text": "Enquire about charging and connection accessories." },
+    { "image": "/assets/computer-repair.jpg", "image_alt": "Computer accessories", "title": "Computer accessories", "text": "Technology products for work, school and home." },
+    { "image": "/assets/playstation-5.jpg", "image_alt": "PlayStation 5 console and controller", "title": "PlayStation 5", "text": "Enquire about console availability, accessories and compatible support." }
+  ],
+  "button_text": "Ask about a product"
+}

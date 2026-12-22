@@ -1,10 +1,582 @@
-# Pages CMS (https://app.pagescms.org) - lets the store edit website photos and videos.
-# Files live in public/assets and the pages reference them as /assets/<name>.
-# Replacing a file under the SAME name updates every page that uses it.
-# Saving here commits to GitHub, and Cloudflare rebuilds the site automatically.
+# Pages CMS (https://app.pagescms.org) - the editor the store uses for lacelltech.ca.
+# Every save commits to GitHub (master) and Cloudflare republishes the site in about a minute.
+# Page layouts live in scripts/render.mjs; this file only describes the editable fields.
+
+settings:
+  content:
+    merge: true
+
 media:
   - name: assets
     label: Website photos & videos
     input: public/assets
     output: /assets
     categories: [image, video]
+
+content:
+  # ------------------------------------------------------------------ business details
+  - name: settings
+    label: Business details
+    type: file
+    path: content/settings.json
+    fields:
+      - { name: phone, label: Phone number, type: string, required: true, description: "Shown in the header, footer, contact blocks and call buttons. Example: 519-962-3005" }
+      - { name: email, label: Email address, type: string, required: true }
+      - { name: address_street, label: Street address, type: string, required: true }
+      - { name: address_city, label: City, type: string, required: true }
+      - { name: address_province, label: Province, type: string, required: true }
+      - { name: address_postal, label: Postal code, type: string, required: true }
+      - { name: hours_open, label: Hours - open days, type: string }
+      - { name: hours_closed, label: Hours - closed days, type: string }
+      - { name: hours_link_text, label: Hours - link text, type: string, description: "Link to the Google listing shown under the hours." }
+      - { name: google_maps_link, label: Google Maps link, type: string, description: "Used by Get directions, the hours link and the Google rating badge." }
+      - { name: facebook, label: Facebook page link, type: string }
+      - { name: instagram, label: Instagram profile link, type: string }
+      - { name: footer_about, label: Footer description, type: text }
+      - { name: share_image, label: Link preview picture, type: image, options: { media: assets }, description: "Picture shown when a page link is shared on WhatsApp, Facebook, etc. Best size 1200 × 630." }
+
+  # ------------------------------------------------------------------ pages
+  - name: pages
+    label: Pages
+    type: group
+    items:
+      # ---------------- Home
+      - name: home
+        label: Home
+        type: file
+        path: content/pages/home.json
+        fields:
+          - name: seo
+            label: Google search listing
+            type: object
+            fields:
+              - { name: title, label: Page title (browser tab and Google), type: string }
+              - { name: description, label: Google description, type: text }
+              - { name: share_title, label: Title when the link is shared, type: string }
+              - { name: share_description, label: Description when the link is shared, type: text }
+          - name: hero
+            label: Top banner
+            type: object
+            fields:
+              - { name: kicker, label: Small line above the headline, type: string }
+              - { name: headline_start, label: Headline - first line, type: string }
+              - { name: headline_highlight, label: Headline - highlighted words, type: string }
+              - { name: headline_end, label: Headline - last words, type: string }
+              - { name: text, label: Text under the headline, type: text }
+              - { name: button_text, label: Quote button text, type: string }
+              - { name: rating_title, label: Google rating badge - main line, type: string, description: "Update when the rating or review count changes." }
+              - { name: rating_text, label: Google rating badge - second line, type: string }
+              - { name: video, label: Banner video (MP4), type: file, options: { media: assets, extensions: [mp4] } }
+              - { name: video_poster, label: Picture shown while the video loads, type: image, options: { media: assets } }
+          - name: services
+            label: Repair services section
+            type: object
+            fields:
+              - { name: kicker, label: Small label, type: string }
+              - { name: title, label: Title, type: text, description: "Press Enter to start a new line." }
+              - { name: link_text, label: Link text (goes to Services), type: string }
+              - name: cards
+                label: Service cards
+                type: object
+                list: { collapsible: { collapsed: true, summary: "{index}. {title}" } }
+                fields:
+                  - { name: image, label: Photo, type: image, options: { media: assets } }
+                  - { name: image_alt, label: Photo description (for accessibility), type: string }
+                  - { name: title, label: Title, type: string }
+                  - { name: text, label: Text, type: text }
+                  - { name: link_text, label: Link text, type: string }
+                  - { name: link, label: Link goes to, type: string, description: "A page address such as /phone-repair or /repair-quote." }
+          - name: products
+            label: Devices & accessories section
+            type: object
+            fields:
+              - { name: kicker, label: Small label, type: string }
+              - { name: title, label: Title, type: text }
+              - { name: link_text, label: Link text (goes to Products), type: string }
+              - name: cards
+                label: Product cards
+                type: object
+                list: { collapsible: { collapsed: true, summary: "{index}. {title}" } }
+                fields:
+                  - { name: image, label: Photo, type: image, options: { media: assets } }
+                  - { name: image_alt, label: Photo description (for accessibility), type: string }
+                  - { name: title, label: Title, type: string }
+                  - { name: text, label: Text, type: text }
+          - name: process
+            label: How it works section
+            type: object
+            fields:
+              - { name: image, label: Photo, type: image, options: { media: assets } }
+              - { name: image_alt, label: Photo description (for accessibility), type: string }
+              - { name: kicker, label: Small label, type: string }
+              - { name: title, label: Title, type: text }
+              - name: steps
+                label: Steps (numbered automatically)
+                type: object
+                list: { collapsible: { collapsed: true, summary: "{index}. {title}" } }
+                fields:
+                  - { name: title, label: Step title, type: string }
+                  - { name: text, label: Step text, type: text }
+              - { name: button_text, label: Button text (goes to the quote form), type: string }
+          - name: trust
+            label: Reputation section (dark band)
+            type: object
+            fields:
+              - { name: kicker, label: Small label, type: string }
+              - { name: title, label: Title, type: text }
+              - name: stats
+                label: Numbers
+                type: object
+                list: { max: 4 }
+                fields:
+                  - { name: value, label: Big value, type: string }
+                  - { name: label, label: Label under it, type: string }
+          - name: requests
+            label: Common repair requests section
+            type: object
+            fields:
+              - { name: kicker, label: Small label, type: string }
+              - { name: title, label: Title, type: text }
+              - name: cards
+                label: Cards
+                type: object
+                list: { collapsible: { collapsed: true, summary: "{index}. {title}" } }
+                fields:
+                  - { name: tag, label: Small tag, type: string }
+                  - { name: title, label: Title, type: string }
+                  - { name: text, label: Text, type: text }
+                  - { name: link_text, label: Link text, type: string }
+                  - { name: link, label: Link goes to, type: string }
+          - name: location
+            label: Visit the store section
+            type: object
+            description: "Address, phone, email and hours come from Business details."
+            fields:
+              - { name: kicker, label: Small label, type: string }
+              - { name: title, label: Title, type: text }
+              - { name: text, label: Text, type: text }
+          - name: media
+            label: Instagram reels section
+            type: object
+            fields:
+              - { name: kicker, label: Small label, type: string }
+              - { name: title, label: Title, type: text }
+              - { name: link_text, label: Link text (goes to Instagram), type: string }
+              - name: reels
+                label: Reels
+                type: object
+                list: { max: 6 }
+                description: "Paste the reel's link, for example https://www.instagram.com/reel/ABC123/. Remove all reels to hide this section."
+                fields:
+                  - { name: url, label: Reel link, type: string }
+                  - { name: title, label: Short description, type: string }
+          - name: devices
+            label: Choose your device section
+            type: object
+            fields:
+              - { name: kicker, label: Small label, type: string }
+              - { name: title, label: Title, type: text }
+              - { name: link_text, label: Link text (goes to Services), type: string }
+              - name: cards
+                label: Device cards
+                type: object
+                list: { collapsible: { collapsed: true, summary: "{index}. {title}" } }
+                fields:
+                  - { name: icon, label: Icon (a symbol or short text), type: string }
+                  - { name: title, label: Device, type: string }
+                  - { name: subtitle, label: Small text, type: string }
+                  - { name: link_text, label: Link text, type: string }
+                  - { name: link, label: Link goes to, type: string }
+          - name: issues
+            label: What's wrong with it section
+            type: object
+            fields:
+              - { name: kicker, label: Small label, type: string }
+              - { name: title, label: Title, type: text }
+              - { name: text, label: Text, type: text }
+              - { name: button_text, label: Button text (goes to the quote form), type: string }
+              - name: items
+                label: Issue tiles (numbered automatically)
+                type: object
+                list: { collapsible: { collapsed: true, summary: "{index}. {title}" } }
+                fields:
+                  - { name: title, label: Issue, type: string }
+                  - { name: subtitle, label: Small text, type: string }
+                  - { name: link, label: Link goes to, type: string, default: /repair-quote }
+          - name: trade_in
+            label: Selling or replacing a phone section
+            type: object
+            fields:
+              - { name: kicker, label: Small label, type: string }
+              - { name: title, label: Title, type: text }
+              - { name: text, label: Text, type: text }
+              - name: steps
+                label: Steps
+                type: object
+                list: { max: 4 }
+                fields:
+                  - { name: title, label: Step title, type: string }
+                  - { name: text, label: Step text, type: text }
+              - { name: button_text, label: Button text (goes to Contact), type: string }
+          - name: faq
+            label: Questions section
+            type: object
+            fields:
+              - { name: kicker, label: Small label, type: string }
+              - { name: title, label: Title, type: text }
+              - { name: text, label: Text, type: text }
+              - { name: button_text, label: WhatsApp button text, type: string }
+              - name: questions
+                label: Questions
+                type: object
+                list: { collapsible: { collapsed: true, summary: "{index}. {question}" } }
+                fields:
+                  - { name: question, label: Question, type: string }
+                  - { name: answer, label: Answer, type: text }
+
+      # ---------------- About
+      - name: about
+        label: About
+        type: file
+        path: content/pages/about.json
+        fields:
+          - name: seo
+            label: Google search listing
+            type: object
+            fields:
+              - { name: title, label: Page title (browser tab and Google), type: string }
+              - { name: description, label: Google description, type: text }
+          - name: hero
+            label: Top banner
+            type: object
+            fields:
+              - { name: breadcrumb, label: Breadcrumb name, type: string }
+              - { name: title, label: Page heading, type: string }
+              - { name: intro, label: Intro text, type: text }
+          - name: feature
+            label: Main section
+            type: object
+            fields:
+              - { name: image, label: Photo, type: image, options: { media: assets } }
+              - { name: image_alt, label: Photo description (for accessibility), type: string }
+              - { name: kicker, label: Small label, type: string }
+              - { name: title, label: Title, type: text }
+              - { name: text, label: Text, type: text, description: "Leave an empty line between paragraphs." }
+              - { name: button_text, label: Button text (goes to Contact), type: string }
+          - name: trust
+            label: Reputation section (dark band)
+            type: object
+            fields:
+              - { name: kicker, label: Small label, type: string }
+              - { name: title, label: Title, type: text }
+              - name: stats
+                label: Numbers
+                type: object
+                list: { max: 4 }
+                fields:
+                  - { name: value, label: Big value, type: string }
+                  - { name: label, label: Label under it, type: string }
+
+      # ---------------- Services
+      - name: services
+        label: Services
+        type: file
+        path: content/pages/services.json
+        fields:
+          - name: seo
+            label: Google search listing
+            type: object
+            fields:
+              - { name: title, label: Page title (browser tab and Google), type: string }
+              - { name: description, label: Google description, type: text }
+          - name: hero
+            label: Top banner
+            type: object
+            fields:
+              - { name: breadcrumb, label: Breadcrumb name, type: string }
+              - { name: title, label: Page heading, type: string }
+              - { name: intro, label: Intro text, type: text }
+          - name: feature
+            label: Main section
+            type: object
+            fields:
+              - { name: image, label: Photo, type: image, options: { media: assets } }
+              - { name: image_alt, label: Photo description (for accessibility), type: string }
+              - { name: kicker, label: Small label, type: string }
+              - { name: title, label: Title, type: text }
+              - { name: text, label: Text, type: text, description: "Leave an empty line between paragraphs." }
+              - { name: bullets, label: Bullet points, type: string, list: true }
+              - { name: button_text, label: Button text, type: string }
+              - { name: button_link, label: Button goes to, type: string }
+          - name: categories
+            label: Service categories
+            type: object
+            fields:
+              - { name: kicker, label: Small label, type: string }
+              - { name: title, label: Title, type: text }
+              - name: cards
+                label: Category cards
+                type: object
+                list: { collapsible: { collapsed: true, summary: "{index}. {title}" } }
+                fields:
+                  - { name: tag, label: Small tag, type: string, description: "Example: 08 · CAMERA" }
+                  - { name: title, label: Title, type: string }
+                  - { name: text, label: Text, type: text }
+                  - { name: link_text, label: Link text, type: string }
+                  - { name: link, label: Link goes to, type: string }
+          - name: faq
+            label: Questions section
+            type: object
+            fields:
+              - { name: kicker, label: Small label, type: string }
+              - { name: title, label: Title, type: text }
+              - name: questions
+                label: Questions
+                type: object
+                list: { collapsible: { collapsed: true, summary: "{index}. {question}" } }
+                fields:
+                  - { name: question, label: Question, type: string }
+                  - { name: answer, label: Answer, type: text }
+          - { name: button_text, label: Bottom button text (goes to the quote form), type: string }
+
+      # ---------------- Products
+      - name: products
+        label: Products
+        type: file
+        path: content/pages/products.json
+        fields:
+          - name: seo
+            label: Google search listing
+            type: object
+            fields:
+              - { name: title, label: Page title (browser tab and Google), type: string }
+              - { name: description, label: Google description, type: text }
+          - name: hero
+            label: Top banner
+            type: object
+            fields:
+              - { name: breadcrumb, label: Breadcrumb name, type: string }
+              - { name: title, label: Page heading, type: string }
+              - { name: intro, label: Intro text, type: text }
+          - { name: kicker, label: Section small label, type: string }
+          - { name: title, label: Section title, type: text }
+          - name: cards
+            label: Product cards
+            type: object
+            list: { collapsible: { collapsed: true, summary: "{index}. {title}" } }
+            fields:
+              - { name: image, label: Photo, type: image, options: { media: assets } }
+              - { name: image_alt, label: Photo description (for accessibility), type: string }
+              - { name: title, label: Title, type: string }
+              - { name: text, label: Text, type: text }
+          - { name: button_text, label: Bottom button text (goes to Contact), type: string }
+
+      # ---------------- Contact
+      - name: contact
+        label: Contact
+        type: file
+        path: content/pages/contact.json
+        description: "Address, phone, email and hours come from Business details."
+        fields:
+          - name: seo
+            label: Google search listing
+            type: object
+            fields:
+              - { name: title, label: Page title (browser tab and Google), type: string }
+              - { name: description, label: Google description, type: text }
+          - name: hero
+            label: Top banner
+            type: object
+            fields:
+              - { name: breadcrumb, label: Breadcrumb name, type: string }
+              - { name: title, label: Page heading, type: string }
+              - { name: intro, label: Intro text, type: text }
+          - name: location
+            label: Store information section
+            type: object
+            fields:
+              - { name: kicker, label: Small label, type: string }
+              - { name: title, label: Title, type: text }
+          - name: form
+            label: Enquiry form
+            type: object
+            fields:
+              - { name: title, label: Title, type: string }
+              - { name: text, label: Text, type: text }
+              - { name: button_text, label: Send button text, type: string }
+
+      # ---------------- FAQ
+      - name: faq
+        label: FAQ
+        type: file
+        path: content/pages/faq.json
+        fields:
+          - name: seo
+            label: Google search listing
+            type: object
+            fields:
+              - { name: title, label: Page title (browser tab and Google), type: string }
+              - { name: description, label: Google description, type: text }
+          - name: hero
+            label: Top banner
+            type: object
+            fields:
+              - { name: breadcrumb, label: Breadcrumb name, type: string }
+              - { name: title, label: Page heading, type: string }
+              - { name: intro, label: Intro text, type: text }
+          - name: questions
+            label: Questions
+            type: object
+            list: { collapsible: { collapsed: true, summary: "{index}. {question}" } }
+            fields:
+              - { name: question, label: Question, type: string }
+              - { name: answer, label: Answer, type: text }
+
+      # ---------------- Repair quote
+      - name: repair-quote
+        label: Repair quote form
+        type: file
+        path: content/pages/repair-quote.json
+        fields:
+          - name: seo
+            label: Google search listing
+            type: object
+            fields:
+              - { name: title, label: Page title (browser tab and Google), type: string }
+              - { name: description, label: Google description, type: text }
+          - name: hero
+            label: Top banner
+            type: object
+            fields:
+              - { name: breadcrumb, label: Breadcrumb name, type: string }
+              - { name: title, label: Page heading, type: string }
+              - { name: intro, label: Intro text, type: text }
+          - name: aside
+            label: Side panel
+            type: object
+            fields:
+              - { name: title, label: Title, type: string }
+              - { name: text, label: Text, type: text }
+          - name: form
+            label: Form choices
+            type: object
+            fields:
+              - { name: device_categories, label: Device category choices, type: string, list: true }
+              - { name: repair_issues, label: Repair issue choices, type: string, list: true }
+              - { name: button_text, label: Submit button text, type: string }
+
+      # ---------------- Privacy & Terms
+      - name: privacy
+        label: Privacy policy
+        type: file
+        path: content/pages/privacy.json
+        fields:
+          - name: seo
+            label: Google search listing
+            type: object
+            fields:
+              - { name: title, label: Page title (browser tab and Google), type: string }
+              - { name: description, label: Google description, type: text }
+          - name: hero
+            label: Top banner
+            type: object
+            fields:
+              - { name: breadcrumb, label: Breadcrumb name, type: string }
+              - { name: title, label: Page heading, type: string }
+              - { name: intro, label: Intro text, type: text }
+          - { name: body, label: Policy text, type: rich-text, options: { format: html } }
+      - name: terms
+        label: Terms of use
+        type: file
+        path: content/pages/terms.json
+        fields:
+          - name: seo
+            label: Google search listing
+            type: object
+            fields:
+              - { name: title, label: Page title (browser tab and Google), type: string }
+              - { name: description, label: Google description, type: text }
+          - name: hero
+            label: Top banner
+            type: object
+            fields:
+              - { name: breadcrumb, label: Breadcrumb name, type: string }
+              - { name: title, label: Page heading, type: string }
+              - { name: intro, label: Intro text, type: text }
+          - { name: body, label: Terms text, type: rich-text, options: { format: html } }
+
+  # ------------------------------------------------------------------ repair pages
+  - name: repairs
+    label: Repair pages
+    type: collection
+    path: content/repairs
+    format: json
+    filename:
+      template: "{title}.json"
+      field: create
+    operations:
+      rename: false
+      delete: false
+    create:
+      label: Add a repair page
+    description: "Each repair page is a page on the site. The file name becomes the address, e.g. xbox-repair → lacelltech.ca/xbox-repair. To remove a page from the site, untick Published."
+    fields:
+      - { name: title, label: Page heading, type: string, required: true, description: "Example: Xbox repair" }
+      - { name: published, label: Published, type: boolean, default: true, description: "Untick to take this page off the website." }
+      - { name: breadcrumb, label: Breadcrumb name (optional), type: string, description: "Shown in the Home / Services / … trail. Leave empty to use the page heading." }
+      - { name: intro, label: Intro text, type: text }
+      - name: seo
+        label: Google search listing
+        type: object
+        fields:
+          - { name: title, label: Page title (browser tab and Google), type: string, description: "Example: Xbox Repair in LaSalle | LaCell Tech" }
+          - { name: description, label: Google description, type: text }
+      - name: menu
+        label: Services menu
+        type: object
+        fields:
+          - { name: show, label: Show in the Services menu, type: boolean, default: true }
+          - { name: order, label: Position in the menu, type: number, default: 10, description: "1 = first." }
+          - { name: label, label: Menu name, type: string }
+          - { name: subtitle, label: Menu small text, type: string }
+          - { name: icon, label: Menu icon (a symbol or short text), type: string, default: "•" }
+          - { name: home_button, label: Home page quick button (optional), type: string, description: "Short button under the home headline, e.g. ⌁ iPhone. Leave empty for none." }
+      - name: feature
+        label: Main section
+        type: object
+        fields:
+          - { name: image, label: Photo, type: image, options: { media: assets } }
+          - { name: image_alt, label: Photo description (for accessibility), type: string }
+          - { name: kicker, label: Small label, type: string }
+          - { name: title, label: Title, type: text }
+          - { name: text, label: Text, type: text, description: "Leave an empty line between paragraphs." }
+          - { name: bullets, label: Bullet points, type: string, list: true }
+          - { name: button_text, label: Button text (goes to the quote form), type: string }
+      - name: issues
+        label: Issue tiles section (optional)
+        type: object
+        description: "Leave the tiles empty to hide this section."
+        fields:
+          - { name: kicker, label: Small label, type: string }
+          - { name: title, label: Title, type: text }
+          - name: items
+            label: Tiles (numbered automatically)
+            type: object
+            list: true
+            fields:
+              - { name: title, label: Issue, type: string }
+              - { name: subtitle, label: Small text, type: string }
+      - name: steps
+        label: Info cards section (optional)
+        type: object
+        description: "Leave the cards empty to hide this section."
+        fields:
+          - { name: kicker, label: Small label, type: string }
+          - { name: title, label: Title, type: text }
+          - name: items
+            label: Cards (numbered automatically)
+            type: object
+            list: true
+            fields:
+              - { name: title, label: Title, type: string }
+              - { name: text, label: Text, type: text }

@@ -1,0 +1,10 @@
+{
+  "seo": { "title": "Request a Repair Quote | LaCell Tech", "description": "Request information about a phone, tablet or computer repair from LaCell Tech." },
+  "hero": { "breadcrumb": "Repair quote", "title": "Request a repair quote", "intro": "Share a few details to help the store understand the device and issue." },
+  "aside": { "title": "Before you submit", "text": "Tell us about your device and the problem. The store will contact you with next steps and pricing." },
+  "form": {
+    "device_categories": ["Phone", "Tablet / iPad", "Laptop", "Desktop computer", "PlayStation 5", "Other"],
+    "repair_issues": ["Screen concern", "Battery concern", "Charging issue", "Software issue", "Other / unsure"],
+    "button_text": "Submit repair request"
+  }
+}

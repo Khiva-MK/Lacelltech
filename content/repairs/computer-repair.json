@@ -1,0 +1,19 @@
+{
+  "title": "Computer & laptop support",
+  "published": true,
+  "breadcrumb": "Computer repair",
+  "intro": "Practical help with supported desktop and laptop technology, subject to confirmed in-store capability.",
+  "seo": { "title": "Computer & Laptop Repair in LaSalle | LaCell Tech", "description": "Computer and laptop support from LaCell Tech in LaSalle, Ontario." },
+  "menu": { "show": true, "order": 4, "label": "Computer & laptop", "subtitle": "Diagnostics · software", "icon": "▰", "home_button": "▰ Mac / PC" },
+  "feature": {
+    "image": "/assets/computer-repair.jpg",
+    "image_alt": "Laptop computer support",
+    "kicker": "Local technical support",
+    "title": "Describe the issue before you visit.",
+    "text": "The team can help determine the appropriate next step for your supported computer or laptop.",
+    "bullets": ["General diagnostics", "Software troubleshooting", "Setup and performance concerns", "Data concerns where supported"],
+    "button_text": "Request computer support"
+  },
+  "issues": { "kicker": "", "title": "", "items": [] },
+  "steps": { "kicker": "", "title": "", "items": [] }
+}

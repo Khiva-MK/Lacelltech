@@ -1,0 +1,19 @@
+{
+  "title": "Tablet & iPad repair",
+  "published": true,
+  "breadcrumb": "Tablet repair",
+  "intro": "Local assessment and technology support for supported tablets, subject to confirmed capability.",
+  "seo": { "title": "Tablet & iPad Repair in LaSalle | LaCell Tech", "description": "Tablet and iPad repair guidance from LaCell Tech in LaSalle, Ontario." },
+  "menu": { "show": true, "order": 3, "label": "Tablet & iPad repair", "subtitle": "Display · battery · power", "icon": "▣", "home_button": "▣ iPad / Tablet" },
+  "feature": {
+    "image": "/assets/products.jpg",
+    "image_alt": "Tablet and mobile device",
+    "kicker": "Supported issues",
+    "title": "Explain the concern clearly.",
+    "text": "Contact the store before visiting so the team can confirm the right next step for your tablet or iPad.",
+    "bullets": ["Display concerns", "Battery and charging concerns", "Buttons and physical damage", "Software troubleshooting"],
+    "button_text": "Request a tablet assessment"
+  },
+  "issues": { "kicker": "", "title": "", "items": [] },
+  "steps": { "kicker": "", "title": "", "items": [] }
+}

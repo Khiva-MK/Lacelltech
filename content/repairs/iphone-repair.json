@@ -1,0 +1,28 @@
+{
+  "title": "iPhone repair",
+  "published": true,
+  "breadcrumb": "",
+  "intro": "Screen, battery, charging and diagnostic support for supported iPhone models in LaSalle.",
+  "seo": { "title": "iPhone Repair in LaSalle | LaCell Tech", "description": "Request iPhone screen, battery, charging and diagnostic support from LaCell Tech in LaSalle." },
+  "menu": { "show": true, "order": 1, "label": "iPhone repair", "subtitle": "Screens · battery · charging", "icon": "⌁", "home_button": "⌁ iPhone" },
+  "feature": {
+    "image": "/assets/phone-repair.jpg",
+    "image_alt": "iPhone and phone repair support",
+    "kicker": "Choose your issue",
+    "title": "Get back to the phone you rely on.",
+    "text": "From cracked screens to battery and charging problems, LaCell Tech helps get your iPhone working again. Call or request a quote for pricing on your model.",
+    "bullets": ["Cracked or unresponsive screen", "Battery and charging concerns", "Charging port and power issues", "Liquid exposure assessment", "Software, setup and connectivity help"],
+    "button_text": "Request iPhone support"
+  },
+  "issues": {
+    "kicker": "Common iPhone issues",
+    "title": "Tell us what changed.",
+    "items": [
+      { "title": "Cracked screen", "subtitle": "Display damage or touch issues" },
+      { "title": "Battery concern", "subtitle": "Power or battery-life issue" },
+      { "title": "Charging problem", "subtitle": "Port, cable or charging fault" },
+      { "title": "Liquid damage", "subtitle": "Assessment and next steps" }
+    ]
+  },
+  "steps": { "kicker": "", "title": "", "items": [] }
+}

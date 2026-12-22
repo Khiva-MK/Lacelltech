@@ -6,6 +6,7 @@
 //   node scripts/build-deploy.mjs --noindex -> keep staging noindex rules
 import { cp, mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import { join } from "node:path";
+import { renderSite } from "./render.mjs";
 
 const root = process.cwd();
 const site = join(root, "site");
@@ -19,9 +20,13 @@ await mkdir(out, { recursive: true });
 const css = (await readFile(join(site, "visual.css"), "utf8")) + "\n" + (await readFile(join(site, "visual-final.css"), "utf8"));
 await writeFile(join(out, "styles.css"), css);
 
-for (const name of await readdir(site)) {
-  if (["styles.css", "visual.css", "visual-final.css"].includes(name)) continue;
-  let text = await readFile(join(site, name), "utf8");
+// Pages, main.js and sitemap.xml are generated from content/ (edited in Pages CMS); see scripts/render.mjs.
+const rendered = await renderSite(root);
+const staticFiles = (await readdir(site)).filter((n) => !["styles.css", "visual.css", "visual-final.css"].includes(n) && !(n in rendered));
+const sources = [...staticFiles.map((n) => [n, () => readFile(join(site, n), "utf8")]), ...Object.entries(rendered).map(([n, t]) => [n, async () => t])];
+
+for (const [name, load] of sources) {
+  let text = await load();
   if (!keepNoindex && name.endsWith(".html") && name !== "404.html") {
     text = text.replace(/<meta name="robots" content="noindex,nofollow">/g, "");
   }

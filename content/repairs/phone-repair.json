@@ -1,0 +1,27 @@
+{
+  "title": "Phone repair",
+  "published": true,
+  "breadcrumb": "",
+  "intro": "Local guidance for common phone concerns. Exact supported models and repair options are confirmed by the store.",
+  "seo": { "title": "Phone Repair in LaSalle | LaCell Tech", "description": "Request phone repair guidance from LaCell Tech in LaSalle, Ontario." },
+  "menu": { "show": false, "order": 0, "label": "Phone repair", "subtitle": "", "icon": "", "home_button": "" },
+  "feature": {
+    "image": "/assets/phone-repair.jpg",
+    "image_alt": "Mobile phone repair service",
+    "kicker": "Common requests",
+    "title": "Start with a clear assessment.",
+    "text": "Tell us what is happening with your phone so the team can advise the next practical step.",
+    "bullets": ["iPhone and supported Android screens", "Battery concerns and charging ports", "Water or liquid damage assessment", "Software and setup troubleshooting"],
+    "button_text": "Request a phone repair quote"
+  },
+  "issues": { "kicker": "", "title": "", "items": [] },
+  "steps": {
+    "kicker": "What to know",
+    "title": "Prepare for your assessment.",
+    "items": [
+      { "title": "Identify the model", "text": "Share the brand and model name if available." },
+      { "title": "Describe the issue", "text": "Explain when the problem began and what changes you noticed." },
+      { "title": "Confirm next steps", "text": "Call or visit for an assessment, availability and a direct answer on options." }
+    ]
+  }
+}

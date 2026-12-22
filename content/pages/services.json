@@ -1,0 +1,37 @@
+{
+  "seo": { "title": "Phone & Computer Repair Services | LaCell Tech", "description": "Explore phone, tablet and computer support services from LaCell Tech in LaSalle, Ontario." },
+  "hero": { "breadcrumb": "Repair services", "title": "Repair services", "intro": "Practical technology support for supported devices. Assessment, availability and repair options are confirmed directly with the LaCell Tech team." },
+  "feature": {
+    "image": "/assets/phone-repair.jpg",
+    "image_alt": "Mobile phone repair and assessment",
+    "kicker": "Mobile devices",
+    "title": "Get device help from a local team.",
+    "text": "LaCell Tech provides technology repair and diagnostic guidance for supported mobile devices.",
+    "bullets": ["Screen concerns", "Battery concerns", "Charging issues", "Software and setup troubleshooting"],
+    "button_text": "View phone repair",
+    "button_link": "/phone-repair"
+  },
+  "categories": {
+    "kicker": "Service categories",
+    "title": "Support for your everyday technology.",
+    "cards": [
+      { "tag": "01 · MOBILE", "title": "Phone & iPhone repair", "text": "Screen, battery, charging and liquid-damage assessment for supported phones. iPhone screen and fast repair experience are publicly evidenced.", "link_text": "Explore iPhone repair →", "link": "/iphone-repair" },
+      { "tag": "02 · TABLETS", "title": "Tablet & iPad repair", "text": "Assessment for common tablet and iPad concerns; exact supported models and repair capability must be confirmed.", "link_text": "Explore tablet repair →", "link": "/tablet-repair" },
+      { "tag": "03 · COMPUTERS", "title": "Computer & laptop support", "text": "Diagnostics and practical troubleshooting for supported desktop and laptop systems, evidenced in public business categories.", "link_text": "Explore computer support →", "link": "/computer-repair" },
+      { "tag": "04 · SCREEN", "title": "Screen replacement", "text": "Screen diagnosis and replacement guidance for supported phones and tablets. Final compatibility and cost require confirmation.", "link_text": "Check screen service →", "link": "/phone-repair" },
+      { "tag": "05 · CHARGING", "title": "Battery & charging port", "text": "Support for battery decline, charging faults and charging-port damage on supported devices.", "link_text": "Request an assessment →", "link": "/repair-quote" },
+      { "tag": "06 · CONSOLE", "title": "PlayStation 5 repair", "text": "Request diagnostics for PS5 power, overheating, HDMI, disc and software concerns. Availability requires confirmation.", "link_text": "Explore PS5 repair →", "link": "/playstation-5-repair" },
+      { "tag": "07 · TECH SUPPORT", "title": "Technical support", "text": "Hands-on help with device setup, software problems and everyday tech questions. Contact the store to arrange a session.", "link_text": "Ask about support →", "link": "/repair-quote" }
+    ]
+  },
+  "faq": {
+    "kicker": "Frequently asked",
+    "title": "Before you request a repair.",
+    "questions": [
+      { "question": "Can you confirm whether my device can be repaired?", "answer": "Call or send a repair request with the device model and issue. The team can confirm available support directly." },
+      { "question": "Do I need an appointment?", "answer": "Appointment availability is not published here. Call the store before visiting to confirm the preferred process." },
+      { "question": "Can you confirm pricing or turnaround?", "answer": "Pricing and turnaround vary by diagnosis and must be confirmed after the device is assessed." }
+    ]
+  },
+  "button_text": "Request a repair quote"
+}

@@ -1,0 +1,137 @@
+{
+  "seo": {
+    "title": "Phone & Computer Repair in LaSalle | LaCell Tech",
+    "description": "Local phone, tablet and computer repair support plus technology products in LaSalle, Ontario. Call LaCell Tech at 519-962-3005.",
+    "share_title": "Expert Phone & Computer Repair in LaSalle",
+    "share_description": "Local technology repair and retail support at Malden Square."
+  },
+  "hero": {
+    "kicker": "Malden Square · LaSalle",
+    "headline_start": "Expert Phone &",
+    "headline_highlight": "Computer Repair",
+    "headline_end": "in LaSalle",
+    "text": "Local device help, practical technology support and in-store guidance for customers across Windsor-Essex.",
+    "button_text": "Request a repair quote",
+    "rating_title": "4.9 Google rating · 341 reviews",
+    "rating_text": "See our reviews on Google",
+    "video": "/assets/lacell-official-banner.mp4",
+    "video_poster": "/assets/lacell-official-banner.jpg"
+  },
+  "services": {
+    "kicker": "Repair services",
+    "title": "Technology support,\nhandled close to home.",
+    "link_text": "Explore repair services",
+    "cards": [
+      { "image": "/assets/phone-repair.jpg", "image_alt": "Phone and mobile device repair illustration", "title": "Mobile phone repair", "text": "Ask about screen, battery, charging and common operating issues for supported phone models.", "link_text": "Phone repair details", "link": "/phone-repair" },
+      { "image": "/assets/products.jpg", "image_alt": "Mobile devices and accessories", "title": "Tablet repair", "text": "Local guidance for supported tablets and iPads, with diagnosis and next steps confirmed in store.", "link_text": "Tablet repair details", "link": "/tablet-repair" },
+      { "image": "/assets/computer-repair.jpg", "image_alt": "Laptop computer technology support", "title": "Computer & laptop support", "text": "Practical help with diagnostics, software troubleshooting and common computer concerns.", "link_text": "Computer repair details", "link": "/computer-repair" }
+    ]
+  },
+  "products": {
+    "kicker": "Devices & accessories",
+    "title": "Find the right everyday tech.",
+    "link_text": "Browse categories",
+    "cards": [
+      { "image": "/assets/hero-phone.jpg", "image_alt": "Mobile phone category", "title": "Mobile devices", "text": "Enquire about available phones and supported devices." },
+      { "image": "/assets/products.jpg", "image_alt": "Protective phone cases and accessories", "title": "Cases & protection", "text": "Protective accessories for everyday device use." },
+      { "image": "/assets/phone-repair.jpg", "image_alt": "Charging and mobile accessories", "title": "Chargers & cables", "text": "Ask about charging solutions and replacement cables." },
+      { "image": "/assets/computer-repair.jpg", "image_alt": "Computer accessories", "title": "Computer accessories", "text": "Technology accessories for work, school and home." }
+    ]
+  },
+  "process": {
+    "image": "/assets/phone-repair.jpg",
+    "image_alt": "Device assessment and repair support",
+    "kicker": "How it works",
+    "title": "A straightforward\nrepair request.",
+    "steps": [
+      { "title": "Describe the problem", "text": "Share the device type and what is happening." },
+      { "title": "Request an assessment", "text": "Send a quote request or call the store for guidance." },
+      { "title": "Visit Malden Square", "text": "Bring the device if an in-store assessment is appropriate." }
+    ],
+    "button_text": "Start a repair request"
+  },
+  "trust": {
+    "kicker": "Community reputation",
+    "title": "Trusted local\ntechnology support.",
+    "stats": [
+      { "value": "4.9", "label": "Google rating" },
+      { "value": "341", "label": "Google reviews" },
+      { "value": "LaSalle", "label": "Serving Windsor-Essex" }
+    ]
+  },
+  "requests": {
+    "kicker": "Common repair requests",
+    "title": "Specific help for specific devices.",
+    "cards": [
+      { "tag": "SCREEN", "title": "iPhone & phone screen repair", "text": "Cracked or unresponsive iPhone and phone screens. Call or request a quote to confirm your model.", "link_text": "Explore screen repair →", "link": "/phone-repair" },
+      { "tag": "POWER", "title": "Battery & charging port", "text": "Help for battery concerns, charging problems and damaged charging ports on supported devices.", "link_text": "Request an assessment →", "link": "/repair-quote" },
+      { "tag": "TECH SUPPORT", "title": "Water damage & diagnostics", "text": "Dropped your device in water or not sure what is wrong? Bring it in for an assessment.", "link_text": "Describe the issue →", "link": "/repair-quote" }
+    ]
+  },
+  "location": {
+    "kicker": "Visit the store",
+    "title": "At Malden Square in LaSalle.",
+    "text": "Drop in for device help or call ahead to discuss your issue before visiting."
+  },
+  "media": {
+    "kicker": "Official LaCell Tech media",
+    "title": "See the work and technology in motion.",
+    "link_text": "Follow @lacelltech",
+    "reels": [
+      { "url": "https://www.instagram.com/reel/DePrOHzOOQj/", "title": "LaCell Tech Instagram reel October 2026" },
+      { "url": "https://www.instagram.com/reel/Dd6wiKaOSo0/", "title": "LaCell Tech Instagram reel September 2026" },
+      { "url": "https://www.instagram.com/reel/Dd0BHWQuhQV/", "title": "LaCell Tech Instagram reel September 2026" }
+    ]
+  },
+  "devices": {
+    "kicker": "Choose your device",
+    "title": "Find the right repair faster.",
+    "link_text": "View every service",
+    "cards": [
+      { "icon": "⌁", "title": "iPhone", "subtitle": "Screen · battery · charging", "link_text": "Start iPhone repair →", "link": "/phone-repair" },
+      { "icon": "≋", "title": "Samsung", "subtitle": "Galaxy screens & service", "link_text": "Start Samsung repair →", "link": "/phone-repair" },
+      { "icon": "▣", "title": "Tablet / iPad", "subtitle": "Display · battery · power", "link_text": "Start tablet repair →", "link": "/tablet-repair" },
+      { "icon": "▰", "title": "Mac / PC", "subtitle": "Diagnostics · software", "link_text": "Start computer support →", "link": "/computer-repair" }
+    ]
+  },
+  "issues": {
+    "kicker": "What’s wrong with it?",
+    "title": "Common repair requests.",
+    "text": "Choose an issue and tell us what is happening. Final capability and cost must be confirmed by the LaSalle store.",
+    "button_text": "Describe my issue",
+    "items": [
+      { "title": "Cracked or black screen", "subtitle": "Phone or tablet display", "link": "/phone-repair" },
+      { "title": "Battery or charging issue", "subtitle": "Battery · charging port · power", "link": "/repair-quote" },
+      { "title": "Liquid damage", "subtitle": "Accidental exposure or corrosion", "link": "/repair-quote" },
+      { "title": "Computer won’t work", "subtitle": "Diagnostics · software · setup", "link": "/computer-repair" },
+      { "title": "Wi-Fi or Bluetooth", "subtitle": "Connectivity troubleshooting", "link": "/repair-quote" },
+      { "title": "Data or software help", "subtitle": "Backup · recovery · reset", "link": "/repair-quote" },
+      { "title": "PlayStation 5 support", "subtitle": "Power · HDMI · overheating · disc", "link": "/playstation-5-repair" }
+    ]
+  },
+  "trade_in": {
+    "kicker": "Device buying & recycling enquiries",
+    "title": "Thinking about selling or replacing your phone?",
+    "text": "Ask LaCell Tech whether an in-store valuation or trade-in option is currently available.",
+    "steps": [
+      { "title": "Tell us the model", "text": "Share brand, model and condition." },
+      { "title": "Ask at the store", "text": "Confirm current availability and pricing." },
+      { "title": "Protect your data", "text": "Back up and remove personal information." }
+    ],
+    "button_text": "Ask about a device"
+  },
+  "faq": {
+    "kicker": "Frequently asked",
+    "title": "Questions about your device?",
+    "text": "Get practical answers before you visit Malden Square.",
+    "button_text": "Chat on WhatsApp",
+    "questions": [
+      { "question": "Do I need an appointment?", "answer": "Appointment availability should be confirmed directly with the store. Calling ahead can help confirm the best next step." },
+      { "question": "How do I know if my device can be repaired?", "answer": "Tell us the brand, model and issue. Supported repairs and compatibility must be confirmed after review or assessment." },
+      { "question": "How much will repair cost?", "answer": "Repair pricing depends on the device and diagnosis. No unsupported price or guarantee is published here." },
+      { "question": "What should I do with liquid damage?", "answer": "Do not continue charging the device. Bring it in for an assessment or call for guidance before attempting more use." },
+      { "question": "Can you help with data or software?", "answer": "Ask about diagnostics, backup, recovery, setup, password or software support. Availability and data-risk limits must be discussed before service." },
+      { "question": "Can I sell or trade my device?", "answer": "A device sale or trade-in is not represented as confirmed. Contact the store to ask whether a valuation or exchange is currently available." }
+    ]
+  }
+}

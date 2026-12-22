@@ -1,0 +1,16 @@
+{
+  "phone": "519-962-3005",
+  "email": "lacelltech@gmail.com",
+  "address_street": "5841 Malden Road, Unit 150",
+  "address_city": "LaSalle",
+  "address_province": "Ontario",
+  "address_postal": "N9H 1S3",
+  "hours_open": "Monday–Saturday: Open",
+  "hours_closed": "Sunday: Closed",
+  "hours_link_text": "View exact hours on Google",
+  "google_maps_link": "https://www.google.com/maps/search/?api=1&query=LaCell+Tech+5841+Malden+Road+LaSalle+Ontario",
+  "facebook": "https://www.facebook.com/lacelltech/",
+  "instagram": "https://www.instagram.com/lacelltech/",
+  "footer_about": "Local phone, tablet and computer technology support in LaSalle, Ontario.",
+  "share_image": "/assets/og-image.jpg"
+}

@@ -1,0 +1,10 @@
+{
+  "seo": { "title": "Frequently Asked Questions | LaCell Tech", "description": "Answers to common questions about LaCell Tech in LaSalle." },
+  "hero": { "breadcrumb": "FAQ", "title": "Frequently asked questions", "intro": "Helpful information for planning a visit or requesting device assistance." },
+  "questions": [
+    { "question": "Where is LaCell Tech located?", "answer": "LaCell Tech is at 5841 Malden Road, Unit 150, LaSalle, Ontario N9H 1S3." },
+    { "question": "What are the operating hours?", "answer": "LaCell Tech is open Monday through Saturday and closed Sunday. Exact daily opening and closing times should be confirmed on the live Google Business Profile before visiting." },
+    { "question": "Can I confirm a repair price before visiting?", "answer": "Specific pricing and turnaround should be confirmed directly after an assessment." },
+    { "question": "Can I book an appointment?", "answer": "Walk-ins are welcome during store hours. To plan ahead, call 519-962-3005 or send a repair quote request and the store will follow up." }
+  ]
+}

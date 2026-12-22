@@ -1,0 +1,10 @@
+{
+  "seo": { "title": "Contact LaCell Tech | LaSalle Store", "description": "Contact or visit LaCell Tech at 5841 Malden Road, Unit 150, LaSalle." },
+  "hero": { "breadcrumb": "Contact", "title": "Contact & location", "intro": "Call, email or visit LaCell Tech at Malden Square in LaSalle." },
+  "location": { "kicker": "Store information", "title": "Visit Malden Square." },
+  "form": {
+    "title": "Send an enquiry",
+    "text": "For device assistance or a product enquiry, complete the form. We will get back to you as soon as possible.",
+    "button_text": "Send enquiry"
+  }
+}

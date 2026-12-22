@@ -1,0 +1,19 @@
+{
+  "title": "Samsung & Android repair",
+  "published": true,
+  "breadcrumb": "Samsung repair",
+  "intro": "Ask about supported Samsung Galaxy and Android phone repair in LaSalle.",
+  "seo": { "title": "Samsung Repair in LaSalle | LaCell Tech", "description": "Request Samsung and Android phone repair guidance from LaCell Tech in LaSalle." },
+  "menu": { "show": true, "order": 2, "label": "Samsung repair", "subtitle": "Galaxy & Android", "icon": "≋", "home_button": "≋ Samsung" },
+  "feature": {
+    "image": "/assets/phone-repair.jpg",
+    "image_alt": "Samsung and Android phone repair",
+    "kicker": "Supported device request",
+    "title": "Choose the issue, then confirm the model.",
+    "text": "Samsung and Android capability must be confirmed for each model. Submit the exact model when requesting support.",
+    "bullets": ["Screen and display concerns", "Battery and charging issues", "Charging-port faults", "Camera and software concerns", "Water and liquid exposure assessment"],
+    "button_text": "Request Samsung support"
+  },
+  "issues": { "kicker": "", "title": "", "items": [] },
+  "steps": { "kicker": "", "title": "", "items": [] }
+}

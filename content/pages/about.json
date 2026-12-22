@@ -1,0 +1,21 @@
+{
+  "seo": { "title": "About LaCell Tech | LaSalle, Ontario", "description": "Learn about LaCell Tech and its local technology retail and repair presence in LaSalle." },
+  "hero": { "breadcrumb": "About", "title": "About LaCell Tech", "intro": "A local technology destination serving LaSalle and Windsor-Essex from Malden Square." },
+  "feature": {
+    "image": "/assets/store.jpg",
+    "image_alt": "Technology device and repair category photography",
+    "kicker": "Our local presence",
+    "title": "Technology support close to home.",
+    "text": "LaCell Tech is located at 5841 Malden Road, Unit 150 in LaSalle. The store provides a place for customers to discuss supported devices, repair concerns and technology products.\n\nDrop in at Malden Square for friendly, in-person help with phones, tablets, computers, PlayStation 5 consoles and accessories.",
+    "button_text": "Visit or contact the store"
+  },
+  "trust": {
+    "kicker": "Customer reputation",
+    "title": "Established local\ncustomer trust.",
+    "stats": [
+      { "value": "4.9", "label": "Google rating" },
+      { "value": "341", "label": "Google reviews" },
+      { "value": "LaSalle", "label": "Windsor-Essex location" }
+    ]
+  }
+}

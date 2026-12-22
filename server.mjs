@@ -1,6 +1,7 @@
 import { createServer } from "node:http";
 import { readFile, stat } from "node:fs/promises";
 import { extname, join, normalize } from "node:path";
+import { renderSite } from "./scripts/render.mjs";
 
 const root = join(process.cwd(), "site");
 const publicRoot = join(process.cwd(), "public");
@@ -17,6 +18,13 @@ createServer(async (req,res)=>{
     let file = pathname === "/" ? "index.html" : normalize(pathname).replace(/^[/\\]+/,"").replace(/\\/g,"/");
     const isAsset = file.startsWith("assets/");
     if (!extname(file) && !isAsset) file += ".html";
+    if (!isAsset) {
+      const rendered = await renderSite(); // re-reads content/ on every request, so edits show on refresh
+      if (file in rendered) {
+        res.writeHead(200,{ "Content-Type": types[extname(file)] || "text/plain; charset=utf-8","X-Robots-Tag":"noindex, nofollow","Cache-Control":"no-cache" });
+        res.end(rendered[file]); return;
+      }
+    }
     const base = isAsset ? publicRoot : root;
     const target = join(base,file);
     if (!target.startsWith(base)) throw new Error("Invalid path");

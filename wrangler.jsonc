@@ -1,0 +1,23 @@
+// Cloudflare hosting for the LaCell Tech site (lacelltech.ca).
+// Deploy: node scripts/build-deploy.mjs && npx wrangler deploy
+{
+  "name": "lacelltech",
+  "main": "./src/worker.js",
+  "compatibility_date": "2026-12-17",
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "lacelltech.ca", "custom_domain": true },
+    { "pattern": "www.lacelltech.ca", "custom_domain": true }
+  ],
+  "assets": {
+    "directory": "./deploy/cloudflare",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*"]
+  },
+  // Website form submissions are emailed here (must be verified in Email Routing).
+  "send_email": [
+    { "name": "SEND_EMAIL", "destination_address": "lacelltech@gmail.com" }
+  ]
+}

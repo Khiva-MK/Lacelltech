@@ -1,0 +1,10 @@
+# Pages CMS (https://app.pagescms.org) - lets the store edit website photos and videos.
+# Files live in public/assets and the pages reference them as /assets/<name>.
+# Replacing a file under the SAME name updates every page that uses it.
+# Saving here commits to GitHub, and Cloudflare rebuilds the site automatically.
+media:
+  - name: assets
+    label: Website photos & videos
+    input: public/assets
+    output: /assets
+    categories: [image, video]
